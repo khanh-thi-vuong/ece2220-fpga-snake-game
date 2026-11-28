@@ -2,7 +2,7 @@
 
 A Snake game implemented in Verilog on the Terasic DE10-Standard
 FPGA board for ECE 2220 — Digital Logic at the University of Manitoba.
-
+dsa
 
 ## Hardware Demonstration
 
